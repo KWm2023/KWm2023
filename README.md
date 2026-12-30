@@ -1,0 +1,31 @@
+<img src="./assets/hero.svg" alt="Khaled Nasser. From database to interface. من قاعدة البيانات إلى الواجهة" width="100%">
+
+<p align="center">I build complete web applications in Arabic and English.<br>أبني تطبيقات ويب متكاملة بالعربية والإنجليزية</p>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg">
+  <img src="./assets/projects.svg" alt="Projects: Stock Management, Clinic and GovEase" width="100%">
+</picture>
+
+<details>
+<summary><b>More about these projects</b></summary>
+
+**Stock Management** · ASP.NET Core, Angular, SQL Server
+- Inventory, sales, purchasing, customers and school orders for a bookstore
+- Barcode scanning from a phone camera, plus printable labels and PDF documents
+- Arabic right-to-left and English, with dark and light themes
+
+**Clinic** · Laravel, Livewire, Tailwind
+- Appointments, doctors and patients
+- Medical records and prescriptions linked to each patient
+
+**GovEase** · Laravel, Livewire, Tailwind
+- Apply for government services online and attach documents
+- Payments and notifications for each applicant
+
+</details>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg">
+  <img src="./assets/skills.svg" alt="Skills. Interface: TypeScript, Angular, Tailwind. Backend: C#, .NET, PHP, Laravel, Node.js. Data: MySQL, SQLite" width="100%">
+</picture>
